@@ -17,6 +17,8 @@ We are pleased to have [Sze Yiu Chau](https://szeyiuchau.github.io/) from Simon 
 
 **Talk Title**: Why do we fall? So we can learn to boost security and privacy for everyone
 
+**Zoom Link**: [Join via Zoom](https://sfu.zoom.us/j/64266535876?pwd=WXRYdnorV0lJTDhCekhibDg5Y0xnZz09)
+
 **Abstract**:  
 Security and privacy are important to many organizations and individuals these days, perhaps more than ever. Unfortunately, the journey from theory to practice is often arduous and full of hidden perils. In this talk, we will first examine case studies of failures in designing, implementing, and deploying security protocols in the context of enterprise‑grade network services. Because of human errors, the security guarantees provided by the underlying systems can often be completely undone, leaving users with a false sense of security. In the second half of the talk, we will explore privacy leaks in academic papers. Through a large‑scale investigation, we found that major academic publishers, including ACM, IEEE, Wiley, Elsevier, Springer, MDPI, and USENIX, all have systemic blind spots in their paper submission and production processes, allowing papers with sensitive metadata and reversibly redacted images to be published. An anonymous survey of paper authors confirmed that some of the extractable facial images indeed violate consents, and there is likely a knowledge gap among researchers. All in all, there is still much work to be done to help people achieve better security and privacy outcomes.
 
